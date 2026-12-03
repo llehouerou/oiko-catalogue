@@ -1,5 +1,5 @@
 {
-  "oiko": "v0.12.1",
+  "oiko": "v0.13.0",
   "modules": [
     {
       "module": "github.com/llehouerou/oiko-arlo",
@@ -7,7 +7,7 @@
       "license": "Apache-2.0",
       "types": {
         "arlo": {
-          "description": "Arlo cameras through Arlo's cloud: the Picture, Live view, Recordings (Arlo's library) and an Event announcing each new one, motion, battery and connection of each camera, and the location's mode (standby, armHome, armAway), which it can set. Two-factor codes are read over IMAP.",
+          "description": "Arlo cameras through Arlo's cloud: the Picture, also taken on demand, Live view, Recordings (Arlo's library) and an Event announcing each new one, motion, battery and connection of each camera, and the location's mode (standby, armHome, armAway), which it can set. Two-factor codes are read over IMAP.",
           "config": {
             "email": "oiko@example.com",
             "passwordFile": "/path/to/arlo-password",
@@ -61,10 +61,14 @@
         {
           "version": "v0.8.0",
           "minOiko": "v0.10.1"
+        },
+        {
+          "version": "v0.9.0",
+          "minOiko": "v0.13.0"
         }
       ],
-      "latest": "v0.8.0",
-      "oiko": "v0.12.1",
+      "latest": "v0.9.0",
+      "oiko": "v0.13.0",
       "compatible": true
     },
     {
@@ -98,7 +102,7 @@
         }
       ],
       "latest": "v0.1.0",
-      "oiko": "v0.12.1",
+      "oiko": "v0.13.0",
       "compatible": true
     },
     {
@@ -125,7 +129,7 @@
         }
       ],
       "latest": "v0.2.0",
-      "oiko": "v0.12.1",
+      "oiko": "v0.13.0",
       "compatible": true
     }
   ],
